@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Угадай место происхождения денег</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <header class="header">
+      <h1>Угадай место происхождения</h1>
+      <div class="progress" id="progress"></div>
+    </header>
+
+    <section class="game">
+      <section class="question-panel">
+        <p class="kicker">Перед вами древняя форма денег. Где она появилась?</p>
+        <h2 id="money"></h2>
+        <div class="fact" id="fact"></div>
+        <div class="options" id="options"></div>
+        <div class="feedback" id="feedback"></div>
+      </section>
+
+      <aside class="reveal-panel">
+        <canvas id="canvas" width="720" height="520"></canvas>
+        <article class="story" id="story">Нажмите на место происхождения - появятся картинка и история.</article>
+      </aside>
+    </section>
+
+    <footer class="footer">
+      <button class="secondary" id="restart">Начать заново</button>
+      <button class="primary" id="next" disabled>Следующий вопрос</button>
+    </footer>
+
+    <section class="start-panel" id="startPanel" aria-live="polite">
+      <div class="start-content">
+        <p class="start-kicker">История денег</p>
+        <h2>Угадай место происхождения</h2>
+        <p>
+          Определите, где появилась древняя форма денег, и откройте историческую справку.
+        </p>
+        <button id="startButton">Начать игру</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
